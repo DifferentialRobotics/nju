@@ -1,4 +1,4 @@
-# 使用realsense\-viewer查看双目图像数据
+# 使用realsense-viewer查看双目图像数据
 
 介绍如何在香橙派（Orange Pi）图形桌面上使用 RealSense 官方工具 realsense\-viewer 查看双目相机的左右目图像与深度图。
 
